@@ -21,7 +21,7 @@ window.SITE = {
   about: "متخصص أول في التقييمات الدولية بوزارة التربية والتعليم الإماراتية، أعمل على دراسات PISA وTIMSS وPIRLS وTALIS وIELS. بدأت معلماً للعلوم، ثم مديراً للمشاريع في ACER، وأكثر من 25 عاماً في التعليم والتقييم. أصنع محتوى يساعد المعلمين على توظيف الذكاء الاصطناعي بوعي وفاعلية.",
   about_en: "Senior International Assessments Specialist at the UAE Ministry of Education, working on PISA, TIMSS, PIRLS, TALIS and IELS. A former science teacher and ACER project manager, with 25+ years in education and assessment. I create content that helps educators use AI thoughtfully and effectively.",
   social: {
-    linkedin:  "https://www.linkedin.com/in/emad-fraij-a66052291/",
+    linkedin:  "https://www.linkedin.com/in/emadadelfraij/",
     youtube:   "",
     tiktok:    "",
     instagram: ""
