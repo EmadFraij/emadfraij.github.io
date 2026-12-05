@@ -271,8 +271,6 @@ footer{margin-top:90px;padding:40px 0;border-top:1px solid var(--line);text-alig
 
 <header class="hero" id="hero">
   <div class="hero-inner" id="heroInner">
-    <div class="avatar"><div class="face" id="face"></div></div>
-    <span class="chip"><i></i><span id="chipName"></span></span>
     <p class="role"><span id="typed"></span><span class="cursor"></span></p>
     <div class="marquee hm" aria-hidden="true"><div class="track" id="t1"></div><div class="track rev" id="t2"></div></div>
     <p class="intro" id="intro"></p>
@@ -391,9 +389,9 @@ footer{margin-top:90px;padding:40px 0;border-top:1px solid var(--line);text-alig
 
   function applyStatic(){
     var h = document.documentElement; h.lang = lang; h.dir = lang==="en" ? "ltr" : "rtl";
-    ["chipName"].forEach(function(id){ document.getElementById(id).textContent = pick(S,"name"); });
+
     document.getElementById("intro").textContent = pick(S,"intro");
-    face(document.getElementById("face"), S.photo);
+
     document.title = pick(S,"name")+" · "+L("docTitle");
     document.querySelectorAll("[data-i18n]").forEach(function(el){ el.textContent = L(el.dataset.i18n); });
     ["q","mq"].forEach(function(id){ document.getElementById(id).placeholder = L("search"); });
